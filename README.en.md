@@ -3,7 +3,7 @@
 [Русский](README.md) · **English**
 
 Senior Full-Stack Developer with a frontend focus. 7+ years of commercial development: SaaS, fintech, enterprise.
-React, Next.js, TypeScript on the frontend; Node.js/NestJS, PostgreSQL, Redis, WebSocket, Docker on the backend.
+React, Next.js, TypeScript on the frontend; Node.js/NestJS, PostgreSQL, Redis,Python FastAPI, WebSocket, Docker on the backend.
 
 I enjoy work where the UI runs into a hard backend problem: realtime and concurrent edits, idempotent payments, offline queues, large data volumes. I write architecture decisions down (ADRs, READMEs that explain the trade-offs) and run tests in CI as well as locally.
 
