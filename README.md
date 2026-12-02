@@ -3,7 +3,7 @@
 **Русский** · [English](README.en.md)
 
 Senior Full-Stack Developer, упор на фронтенд. 7+ лет в коммерческой разработке: SaaS, финтех, enterprise.
-React, Next.js, TypeScript на фронте; Node.js/NestJS, PostgreSQL, Redis, WebSocket, Docker на бэке.
+React, Next.js, TypeScript на фронте; Node.js/NestJS, PostgreSQL, Redis,Python FastAPI, WebSocket, Docker на бэке.
 
 Больше всего люблю задачи, где UI упирается в сложный бэкенд: реалтайм и конкурентные правки, идемпотентные платежи, офлайн-очереди, большие объёмы данных. Архитектурные решения записываю (ADR, README с разбором компромиссов), тесты гоняю в CI, а не только локально.
 
